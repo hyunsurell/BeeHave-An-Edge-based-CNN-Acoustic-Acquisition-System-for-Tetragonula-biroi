@@ -1,0 +1,21 @@
+{
+  "comparison_type": "post-hoc paired comparison of two frozen locked-test evaluations",
+  "new_model_inference_performed": false,
+  "test_set_used_for_retuning": false,
+  "rows": 2225,
+  "classification_mapping": {
+    "non_bee": 0,
+    "bee_present": 1
+  },
+  "shared_test_manifest_sha256": "9ef2faf2ff622a95eee3967356dd3927b8565bc71160b490840dd5f323b410cc",
+  "input_hashes": {
+    "tensorflow_predictions": "8bf73311dc34176dcad0c05f0cc6a7eb7e0600441235fb8495f3674db7b683be",
+    "pytorch_predictions": "31fbb56df489dabb8cf0e2eaeb42505d199f951c0a64f2e898240e3979745b05",
+    "tensorflow_model": "4c781e2248e01efa997f3084a809a0088ecd8104946275d0e18eb84eb839201b",
+    "pytorch_model": "2603ab2c2f78fb20b843511c556e4ad4a6155d1a7d44b7863941d1b353befef5",
+    "test_manifest": "9ef2faf2ff622a95eee3967356dd3927b8565bc71160b490840dd5f323b410cc"
+  },
+  "tensorFlow_threshold": 0.5075232992,
+  "pytorch_threshold": 0.59867800775,
+  "threshold_note": "Each threshold was independently selected and frozen using validation data only."
+}

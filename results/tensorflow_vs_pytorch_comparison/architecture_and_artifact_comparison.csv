@@ -1,0 +1,14 @@
+Framework,TensorFlow/Keras,PyTorch
+Frozen threshold,0.5075232992,0.59867800775
+Convolution filters,"16, 24, 36, 54","24, 36, 54, 81"
+Dense units,64,32
+Spatial dropout,0.1,0.15000000000000002
+Dense dropout,0.15,0.2
+L2 strength,3.082096326084576e-05,3.1923452505844074e-06
+Optimizer,rmsprop,rmsprop
+Initial learning rate,0.001185782568514939,0.00031600011051975446
+Learning-rate scheduler,ReduceLROnPlateau,None
+Saved epoch,47,19
+Inference parameters,84497,183683
+Trainable parameters,84109,183229
+Saved training artifact bytes,776972,745943

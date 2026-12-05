@@ -1,0 +1,14 @@
+{
+  "test": "exact two-sided McNemar test using a binomial distribution",
+  "null_hypothesis": "TensorFlow and PyTorch have equal probabilities of a correct prediction on paired clips",
+  "both_wrong": 6,
+  "tensorflow_wrong_pytorch_correct": 2,
+  "tensorflow_correct_pytorch_wrong": 4,
+  "both_correct": 2213,
+  "discordant_pairs": 6,
+  "exact_two_sided_p_value": 0.6875,
+  "alpha": 0.05,
+  "reject_equal_error_rates": false,
+  "interpretation": "No statistically significant difference in paired error rates.",
+  "assumption_warning": "Three-second clips from the same source recording are correlated. The ordinary McNemar p-value is reported as requested but should not be treated as fully cluster-independent evidence."
+}

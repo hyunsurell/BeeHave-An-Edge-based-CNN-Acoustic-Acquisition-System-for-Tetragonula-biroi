@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "generated_utc": "2026-10-08T16:18:00.770152+00:00",
+  "benchmark_run_id": "20261008T151522Z",
+  "selected_candidate": "keras_resized_128x128",
+  "files_excluding_this_manifest": [
+    {
+      "path": "BeeHave_Final_Raspberry_Pi_Benchmark_Report.docx",
+      "bytes": 702022,
+      "sha256": "4022f809007c7e32c5aec6a53e0a56ff6920bd0ddc790785aa47fc6cecb4da47"
+    },
+    {
+      "path": "figures/figure_01_latency_comparison.pdf",
+      "bytes": 17691,
+      "sha256": "5ec77a972ebffedb2231cd0c3b23086c3645a62056bf679bb0d13d76abdba0ab"
+    },
+    {
+      "path": "figures/figure_01_latency_comparison.png",
+      "bytes": 93799,
+      "sha256": "ba2a12ac89a4cdd572525cc1337e0a4cf89c6ab9d091278d183481484e2a5579"
+    },
+    {
+      "path": "figures/figure_02_memory_comparison.pdf",
+      "bytes": 18277,
+      "sha256": "680b0d4d20004d424bbf7103ef28924efa1a4c60f83ae7c7bab6bf2e579d020d"
+    },
+    {
+      "path": "figures/figure_02_memory_comparison.png",
+      "bytes": 84040,
+      "sha256": "d032006a7f154df575ad48628a06a052d5454478d16e976fed79c3bb770c8ec3"
+    },
+    {
+      "path": "figures/figure_03_startup_comparison.pdf",
+      "bytes": 18043,
+      "sha256": "cea574f3bffef4c45d845911e6582627ce0c518f500738e4910d882370ee2e2a"
+    },
+    {
+      "path": "figures/figure_03_startup_comparison.png",
+      "bytes": 86633,
+      "sha256": "991940a10f55569d353ce2516a2439a265f20ebd63debbcd9618bf9375ebe56b"
+    },
+    {
+      "path": "figures/figure_04_model_compactness.pdf",
+      "bytes": 17039,
+      "sha256": "504336cbcb249ad26cc1d7083e2359eff76ff8a62df34a361e61b3737f37283d"
+    },
+    {
+      "path": "figures/figure_04_model_compactness.png",
+      "bytes": 109867,
+      "sha256": "5407eaa044d1e3fd422ac0ce2501acb7c5ba1ec8b81c057c033b6e078446b0bf"
+    },
+    {
+      "path": "figures/figure_05_locked_test_metrics.pdf",
+      "bytes": 21176,
+      "sha256": "8e5afd3b50bcc6564a96f16463b3cef58da194385433af32c7577405893d1bff"
+    },
+    {
+      "path": "figures/figure_05_locked_test_metrics.png",
+      "bytes": 115024,
+      "sha256": "423f654654499cdb9488a682dcdda043ba82afca009527e0c03024b64cd30381"
+    },
+    {
+      "path": "figures/figure_06_round_stability_and_temperature.pdf",
+      "bytes": 22357,
+      "sha256": "fd5042adf7b1bf1dc963c404691f7fbe785ddc40aa939c80c1222dbec82c157e"
+    },
+    {
+      "path": "figures/figure_06_round_stability_and_temperature.png",
+      "bytes": 212693,
+      "sha256": "3f2f1b3b0c1f900928f570ea64af1d6a2a24cd1e97d6a59b54822a7099dbd453"
+    },
+    {
+      "path": "figures/figure_07_end_to_end_latency_distribution.pdf",
+      "bytes": 16812,
+      "sha256": "9a0643bc0da5beab8e9b4d70390bb14b1b0878e0378e8815f3537a77d8b9f625"
+    },
+    {
+      "path": "figures/figure_07_end_to_end_latency_distribution.png",
+      "bytes": 70462,
+      "sha256": "12476a72dab04439d6d129106e74b2e4242e4e7dde80ac43ddd1360d3609534d"
+    },
+    {
+      "path": "FINAL_REPORT.md",
+      "bytes": 3736,
+      "sha256": "1f37fdbe7006568364066e319115cb25ff9f12cf846783e3572b6a1acd350afc"
+    },
+    {
+      "path": "tables/deployment_decision_matrix.csv",
+      "bytes": 369,
+      "sha256": "7b4c633c8c14ab885987f82f92eee6fc88f74a4618d5f56b320ae621330d5375"
+    },
+    {
+      "path": "tables/locked_test_candidate_metrics.csv",
+      "bytes": 1788,
+      "sha256": "e4d38a538b962963b76c3c5a3030424eaa12c37d9714e7a261428af716a5c818"
+    },
+    {
+      "path": "tables/pi_candidate_summary.csv",
+      "bytes": 547,
+      "sha256": "9d80203939bd52eeaeb96f845749baa75cb68a3d8458f18df51f793c24b4d1e6"
+    },
+    {
+      "path": "tables/round_level_runtime_summary.csv",
+      "bytes": 3669,
+      "sha256": "3eaa883c7785b25187ca1d45ff59fe0909f2cc4f5b18839bde336daa76ce64fe"
+    },
+    {
+      "path": "VERIFICATION_AUDIT.json",
+      "bytes": 683,
+      "sha256": "55ac2caac673cf4abfe536f0a189c400b9ea204ad4fd5eb01235981c77110011"
+    }
+  ]
+}

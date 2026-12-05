@@ -1,0 +1,17 @@
+{
+  "evaluation_type": "one_time_locked_test",
+  "test_manifest": "E:\\BeeHave\\dataset\\dataset_split_20261003\\test_manifest.csv",
+  "test_manifest_sha256": "9ef2faf2ff622a95eee3967356dd3927b8565bc71160b490840dd5f323b410cc",
+  "model": "E:\\BeeHave\\results\\final_training_rmsprop_scheduler_20261004\\beehave_cnn_final.keras",
+  "model_sha256": "4c781e2248e01efa997f3084a809a0088ecd8104946275d0e18eb84eb839201b",
+  "threshold_document": "E:\\BeeHave\\results\\threshold_tuning_20261004\\selected_threshold.json",
+  "frozen_threshold": 0.5075232992,
+  "classification_mapping": {
+    "non_bee": 0,
+    "bee_present": 1
+  },
+  "decision_rule": "bee_present when probability >= frozen threshold",
+  "preprocessing": "bandpass_80_7600",
+  "training_augmentation_used": false,
+  "expected_test_rows": 2225
+}

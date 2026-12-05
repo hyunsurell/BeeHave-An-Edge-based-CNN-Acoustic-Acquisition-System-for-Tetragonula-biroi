@@ -1,0 +1,15 @@
+{
+  "method": "paired cluster bootstrap resampling source_group_id",
+  "iterations": 10000,
+  "seed": 20261004,
+  "clusters": 446,
+  "observed_accuracy_difference_tensorflow_minus_pytorch": 0.0008988764044943753,
+  "bootstrap_mean": 0.0006595873735984164,
+  "bootstrap_median": 0.0008944543828264262,
+  "percentile_95_ci": [
+    0.0,
+    0.0013230502940177135
+  ],
+  "proportion_tensorflow_difference_gt_zero": 0.6372,
+  "proportion_equal_zero": 0.3628
+}

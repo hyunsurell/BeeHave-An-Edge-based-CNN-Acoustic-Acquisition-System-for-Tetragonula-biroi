@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "evaluation_type": "one_time_locked_test",
+  "model_sha256": "4c781e2248e01efa997f3084a809a0088ecd8104946275d0e18eb84eb839201b",
+  "test_manifest_sha256": "9ef2faf2ff622a95eee3967356dd3927b8565bc71160b490840dd5f323b410cc",
+  "test_predictions_sha256": "8bf73311dc34176dcad0c05f0cc6a7eb7e0600441235fb8495f3674db7b683be",
+  "frozen_threshold": 0.5075232992,
+  "test_rows": 2225,
+  "official_metrics": {
+    "threshold": 0.5075232992,
+    "accuracy": 0.9964044943820225,
+    "balanced_accuracy": 0.9966187658495351,
+    "precision": 1.0,
+    "recall_sensitivity": 0.9932375316990701,
+    "specificity": 1.0,
+    "f1": 0.996607294317218,
+    "matthews_correlation_coefficient": 0.9928091496597066,
+    "roc_auc": 0.9999967550535984,
+    "pr_auc_average_precision": 0.9999971406028134,
+    "binary_log_loss": 0.010267809964716434,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.006762468300929839,
+    "negative_predictive_value": 0.9923809523809524,
+    "tn": 1042,
+    "fp": 0,
+    "fn": 8,
+    "tp": 1175,
+    "test_samples": 2225,
+    "test_non_bee": 1042,
+    "test_bee": 1183,
+    "pr_auc_trapezoidal": 0.9999971393927405
+  },
+  "artifact_repair": {
+    "inference_repeated": false,
+    "reason": "Completed score-distribution plot and final report after float32-saturated probability caused an infinite-logit plotting error.",
+    "predictions_modified": false,
+    "metrics_modified": false
+  },
+  "warning": "Do not retune the model, preprocessing, or threshold using these test results."
+}

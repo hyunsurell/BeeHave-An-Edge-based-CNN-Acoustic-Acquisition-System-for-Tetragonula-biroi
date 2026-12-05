@@ -1,0 +1,7 @@
+criterion,advantage,evidence
+Locked-test performance,Keras TFLite,8 versus 10 errors
+End-to-end latency,PyTorch ExecuTorch,17.78% faster
+Runtime memory,Keras TFLite,PyTorch used 21.56x more incremental RSS
+Startup,Keras TFLite,PyTorch runtime import was 931.8x slower
+Artifact compactness,PyTorch ExecuTorch,59.75% smaller
+Final deployment,Keras TFLite,Selected

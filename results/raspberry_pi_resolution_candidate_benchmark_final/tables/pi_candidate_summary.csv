@@ -1,0 +1,3 @@
+candidate,label,preprocessing_mean_ms,inference_mean_ms,end_to_end_mean_ms,incremental_rss_mib,peak_rss_mib,runtime_import_mean_ms,model_load_mean_ms,parameters,model_bytes,desktop_class_agreement
+keras_resized_128x128,Keras 128x128 TFLite/LiteRT-XNNPACK,18.026640879,19.389416274,37.666531229,15.000390625,137.594140625,14.591518099999998,12.153742,84497,341592,1.0
+pytorch_native_128x94,PyTorch native 128x94 ExecuTorch-XNNPACK,14.4903797365,16.293398099,30.9711958045,323.367578125,449.66640625,13595.983987900001,2.7099422,32449,137476,1.0

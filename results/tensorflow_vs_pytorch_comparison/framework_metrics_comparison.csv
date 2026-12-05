@@ -1,0 +1,13 @@
+metric,tensorflow,pytorch,tensorflow_minus_pytorch,interpretation
+Accuracy,0.996404494382,0.995505617978,0.000898876404494,higher is better
+Balanced accuracy,0.99661876585,0.995773457312,0.000845308537616,higher is better
+Precision,1,1,0,higher is better
+Recall / sensitivity,0.993237531699,0.991546914624,0.00169061707523,higher is better
+Specificity,1,1,0,higher is better
+F1-score,0.996607294317,0.995755517827,0.000851776490393,higher is better
+Matthews correlation coefficient,0.99280914966,0.991020465845,0.00178868381434,higher is better
+ROC-AUC,0.999996755054,0.999994321344,2.43370980124e-06,higher is better
+PR-AUC (average precision),0.999997140603,0.999995008408,2.13219436918e-06,higher is better
+Binary log loss,0.0102678099647,0.012413000408,-0.00214519044328,lower is better
+
+Accuracy 95% Wilson CI,"[0.9929208803462961, 0.998176979601449]","[0.9917463150284122, 0.9975568905780966]",,marginal intervals; paired test is primary

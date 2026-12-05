@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "test_rows": 2225,
+  "new_inference_performed": false,
+  "tensorflow_errors": 8,
+  "pytorch_errors": 10,
+  "prediction_disagreements": 6,
+  "accuracy_difference_tensorflow_minus_pytorch": 0.0008988764044943753,
+  "paired_correctness_table": {
+    "both_wrong": 6,
+    "tensorflow_wrong_pytorch_correct": 2,
+    "tensorflow_correct_pytorch_wrong": 4,
+    "both_correct": 2213
+  },
+  "mcnemar_exact_two_sided_p_value": 0.6875,
+  "mcnemar_significant_at_0_05": false,
+  "cluster_bootstrap_accuracy_difference": {
+    "method": "paired cluster bootstrap resampling source_group_id",
+    "iterations": 10000,
+    "seed": 20261004,
+    "clusters": 446,
+    "observed_accuracy_difference_tensorflow_minus_pytorch": 0.0008988764044943753,
+    "bootstrap_mean": 0.0006595873735984164,
+    "bootstrap_median": 0.0008944543828264262,
+    "percentile_95_ci": [
+      0.0,
+      0.0013230502940177135
+    ],
+    "proportion_tensorflow_difference_gt_zero": 0.6372,
+    "proportion_equal_zero": 0.3628
+  },
+  "conclusion": "TensorFlow has a small numerical advantage, but no statistically significant paired accuracy difference was demonstrated.",
+  "causal_limitation": "Different optimized architectures and learning-rate strategies mean this compares complete pipelines, not framework engines in isolation."
+}

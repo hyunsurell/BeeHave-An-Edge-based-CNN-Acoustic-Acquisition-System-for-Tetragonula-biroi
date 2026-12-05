@@ -1,0 +1,52 @@
+{
+  "selected_source_trial": 16,
+  "selection_rule": "highest three-seed mean PR-AUC, ROC-AUC, balanced accuracy, F1; then lower log loss and parameter count",
+  "best_hyperparameters": {
+    "base_filters": 16,
+    "num_blocks": 4,
+    "convs_per_block": 1,
+    "filter_growth": 1.5,
+    "kernel_size": 5,
+    "pooling": "max",
+    "spatial_dropout": 0.1,
+    "dense_units": 64,
+    "dropout": 0.15,
+    "l2_strength": 3.082096326084576e-05,
+    "optimizer_name": "rmsprop",
+    "learning_rate": 0.001185782568514939,
+    "batch_size": 32
+  },
+  "confirmation_summary": {
+    "source_trial": 16,
+    "seeds_completed": 3,
+    "parameter_count": 84497,
+    "total_fp": 41,
+    "total_fn": 0,
+    "mean_epochs": 3.0,
+    "mean_validation_pr_auc": 0.9999997687112591,
+    "std_validation_pr_auc": 3.2709167415298647e-07,
+    "mean_validation_roc_auc": 0.9999997367035282,
+    "std_validation_roc_auc": 3.72357441411605e-07,
+    "mean_validation_log_loss": 0.019627396017313004,
+    "std_validation_log_loss": 0.020387055146431562,
+    "mean_validation_accuracy_at_0_5": 0.9939393939393938,
+    "std_validation_accuracy_at_0_5": 0.007952093218810232,
+    "mean_validation_balanced_accuracy_at_0_5": 0.993522906793049,
+    "std_validation_balanced_accuracy_at_0_5": 0.008498564079818503,
+    "mean_validation_precision_at_0_5": 0.9889530363034974,
+    "std_validation_precision_at_0_5": 0.014462177077337596,
+    "mean_validation_recall_at_0_5": 1.0,
+    "std_validation_recall_at_0_5": 0.0,
+    "mean_validation_f1_at_0_5": 0.9943924002104301,
+    "std_validation_f1_at_0_5": 0.007349443878302213,
+    "rank": 1
+  },
+  "seeds": [
+    20261003,
+    20261004,
+    20261005
+  ],
+  "preprocessing": "bandpass_80_7600",
+  "test_set_used": false,
+  "next_step": "Train a fresh final model, then tune its classification threshold using validation predictions only."
+}

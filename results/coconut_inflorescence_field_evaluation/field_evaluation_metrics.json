@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "analysis_name": "Coconut-inflorescence field deployment evaluation",
+    "generated_utc": "2026-10-18T23:45:56.931696+00:00",
+    "input_annotations": "E:\\BeeHave\\bee_activity_annotation\\annotations\\final_annotations.csv",
+    "source_classifications": "E:\\BeeHave\\deployment_sessions\\session_20261017\\classifications.csv",
+    "decision_source": "annotation_snapshot",
+    "input_sha256_note": "The annotation source was read only; no annotation values were changed.",
+    "annotation_rows": 4800,
+    "complete_source_classification_rows": 5064,
+    "evaluated_window_coverage_of_complete_source_rows": 0.9478672985781991,
+    "not_evaluated_complete_source_rows": 264,
+    "annotation_snapshot_prediction_label_mismatches_replaced_from_original_source": 86,
+    "duration_hours": 4.0,
+    "source_parts": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "session_ids": [
+      "20261016T053709Z"
+    ],
+    "manual_reference_labels": {
+      "bee_present": 159,
+      "non_bee": 4641
+    },
+    "frozen_model_threshold": 0.5075232992,
+    "model_sha256_values": [
+      "592525669d9d876cbd9fe852da1bb5182a0f19bc0f61d01ea08cb1c30b5ebf22"
+    ],
+    "preprocessing_sha256_values": [
+      "cb423458320206e4360bbe5539ffbd9d4dbb5129fc43d6958b33e4ec71416c78"
+    ],
+    "evaluation_rule": "bee-present is positive (1); the user-designated corrected model decision labels in final_annotations.csv define the confusion matrix.",
+    "stored_score_label_mismatches": 86,
+    "scope_limit": "This is a manually annotated, single-session coconut-inflorescence field evaluation. It estimates performance in this observed deployment context; it is not a claim of universal multi-site or multi-colony generalization.",
+    "manual_reference_limit": "Manual acoustic labels are the evaluation reference and may retain uncertainty inherent in human listening under field noise."
+  },
+  "metrics": {
+    "true_negative": 4631,
+    "false_positive": 10,
+    "false_negative": 37,
+    "true_positive": 122,
+    "total_windows": 4800,
+    "manual_bee_prevalence": 0.033125,
+    "predicted_bee_rate": 0.0275,
+    "accuracy": 0.9902083333333334,
+    "precision_ppv": 0.9242424242424242,
+    "recall_sensitivity": 0.7672955974842768,
+    "specificity": 0.997845291962939,
+    "negative_predictive_value": 0.9920736932305055,
+    "f1_score": 0.8384879725085911,
+    "balanced_accuracy": 0.8825704447236079,
+    "matthews_correlation_coefficient": 0.8373236704751974,
+    "false_positive_rate": 0.0021547080370609784,
+    "false_negative_rate": 0.23270440251572327,
+    "false_discovery_rate": 0.07575757575757576,
+    "false_omission_rate": 0.007926306769494431,
+    "roc_auc": 0.7214748502206881,
+    "average_precision_pr_auc": 0.2753560216414359,
+    "brier_score": 0.027720331797203266
+  },
+  "temporal_block_bootstrap_intervals": {
+    "accuracy": {
+      "point_estimate": 0.9902083333333334,
+      "lower_2_5_percentile": 0.987078125,
+      "upper_97_5_percentile": 0.9935416666666667,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    },
+    "precision_ppv": {
+      "point_estimate": 0.9242424242424242,
+      "lower_2_5_percentile": 0.8507449690402477,
+      "upper_97_5_percentile": 0.9807995495495495,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    },
+    "recall_sensitivity": {
+      "point_estimate": 0.7672955974842768,
+      "lower_2_5_percentile": 0.6900538529868976,
+      "upper_97_5_percentile": 0.8321700879765396,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    },
+    "specificity": {
+      "point_estimate": 0.997845291962939,
+      "lower_2_5_percentile": 0.9957171610276535,
+      "upper_97_5_percentile": 0.9995672985786865,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    },
+    "f1_score": {
+      "point_estimate": 0.8384879725085911,
+      "lower_2_5_percentile": 0.782608695652174,
+      "upper_97_5_percentile": 0.88561396340607,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    },
+    "balanced_accuracy": {
+      "point_estimate": 0.8825704447236079,
+      "lower_2_5_percentile": 0.8440752415338598,
+      "upper_97_5_percentile": 0.9152787570984392,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    },
+    "matthews_correlation_coefficient": {
+      "point_estimate": 0.8373236704751974,
+      "lower_2_5_percentile": 0.783714744264263,
+      "upper_97_5_percentile": 0.8844273164953986,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    },
+    "roc_auc": {
+      "point_estimate": 0.7214748502206881,
+      "lower_2_5_percentile": 0.6527912548721555,
+      "upper_97_5_percentile": 0.7835783105216089,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    },
+    "average_precision_pr_auc": {
+      "point_estimate": 0.2753560216414359,
+      "lower_2_5_percentile": 0.19039340377429334,
+      "upper_97_5_percentile": 0.3765540854251757,
+      "bootstrap_replicates": 1000,
+      "method": "five-minute temporal-block bootstrap; descriptive field-session interval, not a multi-site generalization interval"
+    }
+  }
+}

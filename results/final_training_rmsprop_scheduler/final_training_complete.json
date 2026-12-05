@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "model": "E:\\BeeHave\\results\\final_training_rmsprop_scheduler_20261004\\beehave_cnn_final.keras",
+  "saved_model_epoch": 47,
+  "raw_minimum_validation_loss_epoch": 56,
+  "checkpoint_selection_status": "clarified_after_training; model weights were not modified",
+  "validation_predictions": "E:\\BeeHave\\results\\final_training_rmsprop_scheduler_20261004\\validation_predictions.csv",
+  "test_set_used": false,
+  "next_step": "Review and approve validation-only threshold tuning."
+}

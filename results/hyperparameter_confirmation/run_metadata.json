@@ -1,0 +1,16 @@
+{
+  "top_candidate_source_trials": [
+    16,
+    15,
+    18
+  ],
+  "seeds": [
+    20261003,
+    20261004,
+    20261005
+  ],
+  "maximum_epochs": 10,
+  "train_rows": 11094,
+  "validation_rows": 2255,
+  "test_manifest_read": false
+}
