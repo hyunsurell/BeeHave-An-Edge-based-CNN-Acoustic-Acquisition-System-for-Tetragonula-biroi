@@ -1,0 +1,93 @@
+{
+  "winner": "bandpass_80_7600",
+  "selection_basis": "highest validation PR-AUC, then ROC-AUC, then balanced accuracy at 0.5",
+  "test_set_used": false,
+  "feature_configuration": {
+    "sample_rate": 16000,
+    "duration_seconds": 3.0,
+    "n_fft": 1024,
+    "hop_length": 512,
+    "n_mels": 128,
+    "fmin": 20.0,
+    "fmax": 7600.0,
+    "image_height": 128,
+    "image_width": 128,
+    "top_db": 80.0,
+    "standardization_clip": 4.0,
+    "filter_order": 4,
+    "training_gain_db_min": -12.0,
+    "training_gain_db_max": 12.0,
+    "seed": 20261003
+  },
+  "filter_definition": {
+    "no_filter": {
+      "low_hz": null,
+      "high_hz": null
+    },
+    "bandpass_40_7600": {
+      "low_hz": 40.0,
+      "high_hz": 7600.0
+    },
+    "bandpass_80_7600": {
+      "low_hz": 80.0,
+      "high_hz": 7600.0
+    }
+  },
+  "all_results": [
+    {
+      "variant": "bandpass_80_7600",
+      "validation_pr_auc": 1.0,
+      "validation_roc_auc": 1.0,
+      "validation_accuracy_at_0_5": 0.998669623059867,
+      "validation_balanced_accuracy_at_0_5": 0.9985781990521327,
+      "validation_precision_at_0_5": 0.9975062344139651,
+      "validation_recall_at_0_5": 1.0,
+      "validation_f1_at_0_5": 0.9987515605493134,
+      "tn": 1052,
+      "fp": 3,
+      "fn": 0,
+      "tp": 1200,
+      "epochs_completed": 4,
+      "best_validation_pr_auc_during_fit": 1.0,
+      "elapsed_seconds": 293.51096959999995,
+      "rank": 1
+    },
+    {
+      "variant": "bandpass_40_7600",
+      "validation_pr_auc": 1.0,
+      "validation_roc_auc": 1.0,
+      "validation_accuracy_at_0_5": 0.9982261640798226,
+      "validation_balanced_accuracy_at_0_5": 0.9981042654028436,
+      "validation_precision_at_0_5": 0.9966777408637874,
+      "validation_recall_at_0_5": 1.0,
+      "validation_f1_at_0_5": 0.9983361064891847,
+      "tn": 1051,
+      "fp": 4,
+      "fn": 0,
+      "tp": 1200,
+      "epochs_completed": 4,
+      "best_validation_pr_auc_during_fit": 1.0,
+      "elapsed_seconds": 291.68661809997866,
+      "rank": 2
+    },
+    {
+      "variant": "no_filter",
+      "validation_pr_auc": 1.0,
+      "validation_roc_auc": 1.0,
+      "validation_accuracy_at_0_5": 0.9955654101995566,
+      "validation_balanced_accuracy_at_0_5": 0.9952606635071091,
+      "validation_precision_at_0_5": 0.9917355371900827,
+      "validation_recall_at_0_5": 1.0,
+      "validation_f1_at_0_5": 0.995850622406639,
+      "tn": 1045,
+      "fp": 10,
+      "fn": 0,
+      "tp": 1200,
+      "epochs_completed": 4,
+      "best_validation_pr_auc_during_fit": 0.9999996423721313,
+      "elapsed_seconds": 291.8955014999956,
+      "rank": 3
+    }
+  ],
+  "warning": "This selects preprocessing only. It is not final hyperparameter or threshold tuning."
+}

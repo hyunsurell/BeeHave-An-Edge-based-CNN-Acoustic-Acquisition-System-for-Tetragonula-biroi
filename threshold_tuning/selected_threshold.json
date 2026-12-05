@@ -1,0 +1,69 @@
+{
+  "classification_mapping": {
+    "non_bee": 0,
+    "bee_present": 1
+  },
+  "decision_rule": "predict bee_present when bee_probability >= threshold; otherwise predict non_bee",
+  "selected_threshold": 0.5075232992,
+  "selection_rule": "maximum validation balanced accuracy, then F1, then minimum distance to the nearest observed class score",
+  "selected_validation_metrics": {
+    "threshold": 0.5075232992,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall_sensitivity": 1.0,
+    "specificity": 1.0,
+    "f1": 1.0,
+    "youden_j": 1.0,
+    "minimum_score_margin": 0.49246978669999997,
+    "tn": 1055,
+    "fp": 0,
+    "fn": 0,
+    "tp": 1200
+  },
+  "default_threshold_0_5_metrics": {
+    "threshold": 0.5,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall_sensitivity": 1.0,
+    "specificity": 1.0,
+    "f1": 1.0,
+    "youden_j": 1.0,
+    "minimum_score_margin": 0.4849464875,
+    "tn": 1055,
+    "fp": 0,
+    "fn": 0,
+    "tp": 1200
+  },
+  "score_separation": {
+    "maximum_non_bee_probability": 0.0150535125,
+    "minimum_bee_probability": 0.9999930859,
+    "perfect_separation_gap": 0.9849395734,
+    "default_0_5_inside_gap": true,
+    "selected_threshold_inside_gap": true
+  },
+  "bootstrap_stability": {
+    "iterations": 2000,
+    "seed": 20261004,
+    "median": 0.5075232992,
+    "mean": 0.505346687522225,
+    "standard_deviation": 0.0028644889784670054,
+    "percentile_2_5": 0.5005415951,
+    "percentile_97_5": 0.5075258026,
+    "minimum": 0.5000844527,
+    "maximum": 0.50752669665
+  },
+  "curve_areas": {
+    "roc_auc_trapezoidal": 1.0,
+    "pr_auc_trapezoidal": 1.0
+  },
+  "validation_rows": 2255,
+  "validation_negatives": 1055,
+  "validation_positives": 1200,
+  "validation_predictions_sha256": "1ad2e8198c8abfeb63eda0e7f6ea6d6cedbeed5cca00a478c9458b08f550876c",
+  "final_model_sha256": "4c781e2248e01efa997f3084a809a0088ecd8104946275d0e18eb84eb839201b",
+  "test_set_used": false,
+  "status": "frozen_for_one_time_locked_test_evaluation",
+  "warning": "Threshold performance is internal-validation performance and may shift under new microphones, locations, gains, and environmental conditions."
+}

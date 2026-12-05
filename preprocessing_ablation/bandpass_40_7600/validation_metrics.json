@@ -1,0 +1,17 @@
+{
+  "variant": "bandpass_40_7600",
+  "validation_pr_auc": 1.0,
+  "validation_roc_auc": 1.0,
+  "validation_accuracy_at_0_5": 0.9982261640798226,
+  "validation_balanced_accuracy_at_0_5": 0.9981042654028436,
+  "validation_precision_at_0_5": 0.9966777408637874,
+  "validation_recall_at_0_5": 1.0,
+  "validation_f1_at_0_5": 0.9983361064891847,
+  "tn": 1051,
+  "fp": 4,
+  "fn": 0,
+  "tp": 1200,
+  "epochs_completed": 4,
+  "best_validation_pr_auc_during_fit": 1.0,
+  "elapsed_seconds": 291.68661809997866
+}

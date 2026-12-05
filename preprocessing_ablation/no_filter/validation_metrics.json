@@ -1,0 +1,17 @@
+{
+  "variant": "no_filter",
+  "validation_pr_auc": 1.0,
+  "validation_roc_auc": 1.0,
+  "validation_accuracy_at_0_5": 0.9955654101995566,
+  "validation_balanced_accuracy_at_0_5": 0.9952606635071091,
+  "validation_precision_at_0_5": 0.9917355371900827,
+  "validation_recall_at_0_5": 1.0,
+  "validation_f1_at_0_5": 0.995850622406639,
+  "tn": 1045,
+  "fp": 10,
+  "fn": 0,
+  "tp": 1200,
+  "epochs_completed": 4,
+  "best_validation_pr_auc_during_fit": 0.9999996423721313,
+  "elapsed_seconds": 291.8955014999956
+}
