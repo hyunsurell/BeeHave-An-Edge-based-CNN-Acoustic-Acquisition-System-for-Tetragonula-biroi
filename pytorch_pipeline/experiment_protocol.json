@@ -1,0 +1,26 @@
+{
+  "experiment": "BeeHave TensorFlow-Keras versus PyTorch controlled comparison",
+  "status": "preregistered_before_pytorch_training",
+  "data_split": "E:\\BeeHave\\dataset\\dataset_split_20261003",
+  "split_counts": {
+    "train": {"total": 11094, "bee": 5904, "non_bee": 5190},
+    "validation": {"total": 2255, "bee": 1200, "non_bee": 1055},
+    "test": {"total": 2225, "bee": 1183, "non_bee": 1042}
+  },
+  "labels": {"non_bee": 0, "bee_present": 1},
+  "preprocessing": "byte-identical copy of the frozen TensorFlow audio_features.py; bandpass_80_7600",
+  "input_layout": {"stored_features": "NHWC", "pytorch_model": "NCHW", "operation": "transpose only"},
+  "chronology": [
+    "stage_1_environment_model_and_preprocessing_preflight",
+    "optuna_search_20_trials_10_max_epochs",
+    "top_3_confirmation_across_3_seeds",
+    "optimizer_scheduler_pilot_20_epochs_per_condition",
+    "final_training_100_max_epochs",
+    "validation_only_threshold_tuning_2000_bootstraps",
+    "one_time_pytorch_locked_test",
+    "paired_tensorflow_pytorch_comparison_and_mcnemar_test"
+  ],
+  "selection_policy": "All PyTorch choices are made from training and validation only, without using known TensorFlow test performance as a selection criterion.",
+  "test_policy": "The PyTorch candidate and threshold must be frozen before its one-time test evaluation.",
+  "approval_policy": "Each computational phase requires explicit user approval before execution."
+}

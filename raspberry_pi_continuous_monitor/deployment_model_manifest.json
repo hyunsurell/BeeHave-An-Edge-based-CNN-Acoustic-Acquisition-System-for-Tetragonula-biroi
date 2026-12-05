@@ -1,0 +1,31 @@
+{
+  "status": "current_verified_deployable_model_pending_native_experiment_completion",
+  "framework": "TensorFlow/Keras exported to float32 TFLite",
+  "runtime": "LiteRT/XNNPACK",
+  "artifact": "models/beehave_tensorflow_float32.tflite",
+  "sha256": "592525669d9d876cbd9fe852da1bb5182a0f19bc0f61d01ea08cb1c30b5ebf22",
+  "parameters": 84497,
+  "threshold": 0.5075232992,
+  "class_mapping": {
+    "non_bee": 0,
+    "bee": 1
+  },
+  "input_shape": [1, 128, 128, 1],
+  "preprocessing": {
+    "source": "scripts/portable_audio_features.py",
+    "sha256": "cb423458320206e4360bbe5539ffbd9d4dbb5129fc43d6958b33e4ec71416c78",
+    "sample_rate_hz": 16000,
+    "window_seconds": 3.0,
+    "bandpass_hz": [80, 7600],
+    "filter_order": 4,
+    "n_fft": 1024,
+    "hop_length": 512,
+    "n_mels": 128,
+    "mel_range_hz": [20, 7600],
+    "top_db": 80,
+    "per_example_standardization": true,
+    "resize": [128, 128]
+  },
+  "selection_note": "This is the best fully exported and Raspberry-Pi-verified deployment candidate currently available. Reassess after the native 128x94 experiment completes final training, threshold tuning, locked-test evaluation, export, equivalence verification, and Pi benchmarking."
+}
+

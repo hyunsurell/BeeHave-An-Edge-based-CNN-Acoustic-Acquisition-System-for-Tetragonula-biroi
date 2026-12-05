@@ -1,0 +1,258 @@
+{
+  "status": "complete",
+  "purpose": "IEEE manuscript waveform and log-mel visualization",
+  "canonical_audio_features": "E:\\BeeHave\\cnn_pipeline\\audio_features.py",
+  "canonical_audio_features_sha256": "1364cd146982f05a93c962d5fffccc3bc3f817e910a27b4833aea43282216172",
+  "feature_configuration": {
+    "sample_rate": 16000,
+    "duration_seconds": 3.0,
+    "n_fft": 1024,
+    "hop_length": 512,
+    "n_mels": 128,
+    "fmin": 20.0,
+    "fmax": 7600.0,
+    "image_height": 128,
+    "image_width": 128,
+    "top_db": 80.0,
+    "standardization_clip": 4.0,
+    "filter_order": 4,
+    "training_gain_db_min": -12.0,
+    "training_gain_db_max": 12.0,
+    "seed": 20261003
+  },
+  "filter_variant": "bandpass_80_7600",
+  "training_gain_applied_to_figures": false,
+  "raw_logmel_definition": "After only mono conversion, 16-kHz resampling, and 3-s length correction; before DC removal and bandpass filtering.",
+  "final_logmel_definition": "Bandpass-filtered relative-dB log-mel, per-example standardized, clipped to +/-4 SD, divided by 4, and resized to 128x128x1.",
+  "bee_selection_qualification": "Manually labeled bee_present; no annotation note documenting interference; no clipping; stable harmonic series. Field audio is described as wing-beat-dominant, not anechoic.",
+  "bee_annotation": {
+    "segment_id": "session_20260930_024032__part02__segment0901",
+    "annotation_source": "annotator_b",
+    "session_id": "session_20260930_024032",
+    "recording_part": 2,
+    "parent_recording_id": "session_20260930_024032__part02",
+    "source_wav": "E:\\BeeHave\\dataset\\bee\\session_20260930_024032\\audio_20260930_024032_part02_20260930_034032.wav",
+    "segment_index": 901,
+    "start_seconds": 2703.0,
+    "end_seconds": 2706.0,
+    "segment_start_timestamp": "2026-09-30T04:25:35+08:00",
+    "segment_end_timestamp": "2026-09-30T04:25:38+08:00",
+    "annotation_label": "bee_present",
+    "supervised_label": 1,
+    "eligible_for_supervised_training": true,
+    "reviewer": "Luis",
+    "reviewed_at": "2026-10-02T00:07:08+08:00",
+    "annotation_notes": null,
+    "recommended_split": "train_candidate",
+    "source_sample_rate_hz": 48000,
+    "source_active_channel_zero_based": 0,
+    "audio_rms_mean": 0.0038182166666666,
+    "audio_rms_max": 0.003987055,
+    "audio_peak_max": 0.022342682,
+    "audio_clipping_ratio_max": 0.0,
+    "candidate_f0_median_hz": 179.689586,
+    "candidate_f0_min_hz": 177.470954,
+    "candidate_f0_max_hz": 182.499388,
+    "harmonic_score_mean": 0.983995,
+    "harmonic_confidence_mode": "HIGH",
+    "quality_flag_mode": "OK"
+  },
+  "bee": {
+    "sample_id": "session_20260930_024032__part02__segment0901",
+    "class_name": "bee",
+    "category": "Tetragonula biroi present",
+    "split": "train",
+    "source_collection": "local_tetragonula_biroi",
+    "source_group_id": "bee_recording::session_20260930_024032__part02",
+    "source_recording_id": "session_20260930_024032__part02",
+    "source_audio_path": "E:\\BeeHave\\dataset\\raw_recordings\\bee\\session_20260930_024032\\audio_20260930_024032_part02_20260930_034032.wav",
+    "segment_audio_path": NaN,
+    "start_seconds": 2703.0,
+    "end_seconds": 2706.0,
+    "annotation_label": "bee_present",
+    "reviewer": "Luis",
+    "reviewed_at": "2026-10-02T00:07:08+08:00",
+    "native_sample_rate": 48000,
+    "native_channels": 2,
+    "native_subtype": "PCM_32",
+    "exact_raw_copy_or_sample_verification": true,
+    "raw_metrics_after_format_harmonization": {
+      "rms_dbfs": -54.47522946209225,
+      "peak": 0.007487415336072445,
+      "clipping_fraction": 0.0,
+      "energy_below_80_hz_fraction": 0.028996529057621956,
+      "energy_above_7600_hz_fraction": 0.0004954554024152458,
+      "dominant_frequencies_80_to_2000_hz": [
+        179.6875,
+        183.59375,
+        175.78125,
+        363.28125,
+        359.375,
+        367.1875,
+        355.46875,
+        187.5,
+        171.875,
+        351.5625,
+        398.4375,
+        371.09375
+      ]
+    },
+    "processed_metrics": {
+      "rms_dbfs": -54.618067941521616,
+      "peak": 0.007535121403634548,
+      "clipping_fraction": 0.0,
+      "energy_below_80_hz_fraction": 0.00038751907413825393,
+      "energy_above_7600_hz_fraction": 1.0429660505906213e-05,
+      "dominant_frequencies_80_to_2000_hz": [
+        179.6875,
+        183.59375,
+        175.78125,
+        363.28125,
+        359.375,
+        367.1875,
+        355.46875,
+        187.5,
+        171.875,
+        351.5625,
+        398.4375,
+        371.09375
+      ]
+    },
+    "audio_outputs": {
+      "raw_native": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_raw_native_stereo_48k_pcm32.wav",
+        "sha256": "c73fda45cf10836026bd968b62903a5fed9ae3e5eec01718a941f494a671b414",
+        "duration_seconds": 3.0,
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "active_channel": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_raw_active_channel_mono_48k_pcm32.wav",
+        "sha256": "b74028a5e9606ef4ad759449bf18d3f84fd72436007a6fb3cdbe1413939abe9f",
+        "duration_seconds": 3.0,
+        "sample_rate": 48000,
+        "channels": 1
+      },
+      "audition_copy": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_audition_only_plus24dB_mono_48k.wav",
+        "sha256": "4298f953ef9db87b76850de187d198e68e05b6e211872601ff6a6f8e6be475a4",
+        "duration_seconds": 3.0,
+        "sample_rate": 48000,
+        "channels": 1
+      },
+      "model_reader_input": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_model_reader_input_mono_16k.wav",
+        "sha256": "cf707e028c4b91ef0055785f29e7fd7a13634eaadd86d4feb23ed792a7ba7ee5",
+        "duration_seconds": 3.0,
+        "sample_rate": 16000,
+        "channels": 1
+      },
+      "preprocessed": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_preprocessed_mono_16k.wav",
+        "sha256": "e141c44df0ba846449605f6f807c9315be4e720ee4efedd3c055945c09f46d92",
+        "duration_seconds": 3.0,
+        "sample_rate": 16000,
+        "channels": 1
+      }
+    }
+  },
+  "non_bee": {
+    "sample_id": "NB07016",
+    "class_name": "non_bee",
+    "category": "chicken",
+    "split": "train",
+    "source_collection": "local_reviewed",
+    "source_group_id": "local_parent_recording::audio_20260926_080203_part05_20260926_120203.wav",
+    "source_recording_id": "audio_20260926_080203_part05_20260926_120203.wav",
+    "source_audio_path": "E:\\BeeHave\\dataset\\non_bee_event_extraction_20261003\\final_non_bee_dataset\\chicken__part05__t001980000ms__n00283.wav",
+    "segment_audio_path": "E:\\BeeHave\\dataset\\final_non_bee_3s_7287\\audio\\local_reviewed\\chicken\\NB07016__local_reviewed__chicken__d1ca501048__t000000000ms.wav",
+    "start_seconds": 0.0,
+    "end_seconds": 3.0,
+    "annotation_label": "non_bee",
+    "reviewer": "Nica",
+    "reviewed_at": NaN,
+    "native_sample_rate": 16000,
+    "native_channels": 1,
+    "native_subtype": "PCM_16",
+    "exact_raw_copy_or_sample_verification": true,
+    "raw_metrics_after_format_harmonization": {
+      "rms_dbfs": -39.03523354532308,
+      "peak": 0.0662841796875,
+      "clipping_fraction": 0.0,
+      "energy_below_80_hz_fraction": 0.00023427662381436676,
+      "energy_above_7600_hz_fraction": 0.00013987557031214237,
+      "dominant_frequencies_80_to_2000_hz": [
+        1558.59375,
+        1628.90625,
+        1554.6875,
+        1609.375,
+        1632.8125,
+        1605.46875,
+        1562.5,
+        1625.0,
+        1652.34375,
+        1578.125,
+        1597.65625,
+        1621.09375
+      ]
+    },
+    "processed_metrics": {
+      "rms_dbfs": -39.03846608047466,
+      "peak": 0.06543026864528656,
+      "clipping_fraction": 0.0,
+      "energy_below_80_hz_fraction": 1.1387922313588206e-05,
+      "energy_above_7600_hz_fraction": 4.143895694141975e-06,
+      "dominant_frequencies_80_to_2000_hz": [
+        1558.59375,
+        1628.90625,
+        1554.6875,
+        1609.375,
+        1632.8125,
+        1605.46875,
+        1562.5,
+        1625.0,
+        1652.34375,
+        1578.125,
+        1597.65625,
+        1621.09375
+      ]
+    },
+    "audio_outputs": {
+      "raw_native": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\non_bee_selected_raw_original_3s.wav",
+        "sha256": "db7386f04421f14a68f380ddfac6bc565f3d654e8e704be32a104c5665431837",
+        "duration_seconds": 3.0,
+        "sample_rate": 16000,
+        "channels": 1
+      },
+      "active_channel": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\non_bee_selected_raw_original_3s.wav",
+        "sha256": "db7386f04421f14a68f380ddfac6bc565f3d654e8e704be32a104c5665431837",
+        "duration_seconds": 3.0,
+        "sample_rate": 16000,
+        "channels": 1
+      },
+      "audition_copy": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\non_bee_selected_raw_original_3s.wav",
+        "sha256": "db7386f04421f14a68f380ddfac6bc565f3d654e8e704be32a104c5665431837",
+        "duration_seconds": 3.0,
+        "sample_rate": 16000,
+        "channels": 1
+      },
+      "model_reader_input": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\non_bee_selected_model_reader_input_mono_16k.wav",
+        "sha256": "80ef91dbc0542c5859aab15d33adcdc7415b6d4f0fb5505806b585f225c6219b",
+        "duration_seconds": 3.0,
+        "sample_rate": 16000,
+        "channels": 1
+      },
+      "preprocessed": {
+        "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\non_bee_selected_preprocessed_mono_16k.wav",
+        "sha256": "731f88f7f31f74b16eeaa80ed38d3ef05f509abc2cc24c52cf5a1dbc138e75aa",
+        "duration_seconds": 3.0,
+        "sample_rate": 16000,
+        "channels": 1
+      }
+    }
+  }
+}

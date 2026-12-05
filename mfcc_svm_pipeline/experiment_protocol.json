@@ -1,0 +1,56 @@
+{
+  "experiment": "BeeHave Log-Mel Spectrogram + CNN versus MFCC + SVM",
+  "status": "corrected_and_preregistered_before_fresh_optuna_search",
+  "created_date": "2026-10-06",
+  "data_split": "E:\\BeeHave\\dataset\\dataset_split_20261003",
+  "split_counts": {
+    "train": {"total": 11094, "bee": 5904, "non_bee": 5190},
+    "validation": {"total": 2255, "bee": 1200, "non_bee": 1055},
+    "test": {"total": 2225, "bee": 1183, "non_bee": 1042}
+  },
+  "labels": {"non_bee": 0, "bee_present": 1},
+  "shared_preprocessing": {
+    "canonical_source": "E:\\BeeHave\\cnn_pipeline_20261003\\audio_features.py",
+    "sample_rate_hz": 16000,
+    "duration_seconds": 3.0,
+    "mono": true,
+    "dc_removal": true,
+    "training_only_deterministic_gain_db": [-12.0, 12.0],
+    "bandpass_hz": [80.0, 7600.0],
+    "filter_order": 4,
+    "n_fft": 1024,
+    "hop_length": 512,
+    "window": "hann",
+    "n_mels": 128,
+    "fmin_hz": 20.0,
+    "fmax_hz": 7600.0,
+    "power": 2.0,
+    "top_db": 80.0
+  },
+  "necessary_feature_difference": {
+    "log_mel_cnn": "per-example standardized and resized 128x128 Log-Mel image",
+    "mfcc_svm": "DCT-II MFCCs with temporal statistics and training-only StandardScaler",
+    "reason": "MFCC must replace the CNN-specific image conversion; otherwise this would not be an MFCC comparison"
+  },
+  "solver_policy": {
+    "linear": "scikit-learn LinearSVC using LIBLINEAR, dual=auto, squared-hinge loss, max_iter=50000; non-converged trials rejected",
+    "rbf": "scikit-learn SVC using LIBSVM with a 4096 MiB kernel cache",
+    "probability_calibration": "group-safe CalibratedClassifierCV after final selection",
+    "correction_reason": "The pilot's high-C SVC linear trial exceeded nine minutes; LIBSVM kernel SVC is not the scalable linear solver.",
+    "aborted_pilot_archive": "E:\\BeeHave\\results\\mfcc_svm_optuna_search_20261006_aborted_high_c_libsvm_pilot",
+    "pilot_trials_reused": false
+  },
+  "chronology": [
+    "preflight",
+    "training_and_validation_mfcc_feature_cache",
+    "optuna_search_20_trials_using_training_and_validation_only",
+    "top_3_confirmation_with_5_fold_stratified_source_group_cv",
+    "final_svm_fit_on_training_only_with_group_safe_sigmoid_calibration",
+    "validation_only_threshold_tuning_with_2000_bootstraps",
+    "one_time_locked_test",
+    "paired_three_model_comparison_with_mcnemar_and_cluster_bootstrap"
+  ],
+  "framework_statement": "SVM is framework-independent and is implemented with scikit-learn/libsvm. It will be compared with both the TensorFlow/Keras and PyTorch Log-Mel CNN results; duplicating SVM in TensorFlow and PyTorch would not be a meaningful framework experiment.",
+  "test_policy": "The SVM model, calibration, and threshold must be frozen before the SVM test manifest is opened.",
+  "approval_policy": "Print and review every computational stage configuration before execution; start only after explicit user approval."
+}

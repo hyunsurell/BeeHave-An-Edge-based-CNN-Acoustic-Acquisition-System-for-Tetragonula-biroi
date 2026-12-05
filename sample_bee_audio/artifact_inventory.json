@@ -1,0 +1,161 @@
+{
+  "status": "complete_verified",
+  "file_count": 31,
+  "files": [
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_audition_only_plus24dB_mono_48k.wav",
+      "bytes": 432044,
+      "sha256": "4298f953ef9db87b76850de187d198e68e05b6e211872601ff6a6f8e6be475a4"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_model_reader_input_mono_16k.wav",
+      "bytes": 144044,
+      "sha256": "cf707e028c4b91ef0055785f29e7fd7a13634eaadd86d4feb23ed792a7ba7ee5"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_preprocessed_mono_16k.wav",
+      "bytes": 144044,
+      "sha256": "e141c44df0ba846449605f6f807c9315be4e720ee4efedd3c055945c09f46d92"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_raw_active_channel_mono_48k_pcm32.wav",
+      "bytes": 576044,
+      "sha256": "b74028a5e9606ef4ad759449bf18d3f84fd72436007a6fb3cdbe1413939abe9f"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\bee_selected_raw_native_stereo_48k_pcm32.wav",
+      "bytes": 1152044,
+      "sha256": "c73fda45cf10836026bd968b62903a5fed9ae3e5eec01718a941f494a671b414"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\non_bee_selected_model_reader_input_mono_16k.wav",
+      "bytes": 144044,
+      "sha256": "80ef91dbc0542c5859aab15d33adcdc7415b6d4f0fb5505806b585f225c6219b"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\non_bee_selected_preprocessed_mono_16k.wav",
+      "bytes": 144044,
+      "sha256": "731f88f7f31f74b16eeaa80ed38d3ef05f509abc2cc24c52cf5a1dbc138e75aa"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\audio\\non_bee_selected_raw_original_3s.wav",
+      "bytes": 96044,
+      "sha256": "db7386f04421f14a68f380ddfac6bc565f3d654e8e704be32a104c5665431837"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\documentation\\IEEE_methodology_and_figure_explanations.docx",
+      "bytes": 1354394,
+      "sha256": "34ff294fb679c6e1a47578c7a1c53bd07b3d93bd45e020bf4c53ee13e789f2a1"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\documentation\\IEEE_methodology_and_figure_explanations.md",
+      "bytes": 6404,
+      "sha256": "0e36add0be1f987b2f6ea00bf1af69c30cad6c7508e229503584a4e952ae15d1"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\bee_logmel_spectral_progression_ieee.pdf",
+      "bytes": 103838,
+      "sha256": "fc49d90f876cdfbad18980ced29371fa6cbd7c0d7bb741f1161b7a4f5ef0eb74"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\bee_logmel_spectral_progression_ieee.png",
+      "bytes": 412429,
+      "sha256": "b3ad523cd499d1f46adcda4e168474848284c84a10522d211f2ba44dd53b42e5"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\bee_logmel_spectral_progression_ieee.tiff",
+      "bytes": 2507146,
+      "sha256": "110673be9a8356cb6436c628be4548f7bf477f4eefa33d8ce09c297ee9f5571f"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\bee_raw_vs_preprocessed_logmel_ieee.pdf",
+      "bytes": 181872,
+      "sha256": "d098ba6355ea9af15947949ed19528ef406138a202d42b35e8f72eeb4ea5ac3b"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\bee_raw_vs_preprocessed_logmel_ieee.png",
+      "bytes": 684853,
+      "sha256": "894c65edb1e494a3d35336a770874224d329fb8691b6da0c770d29cca1428242"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\bee_raw_vs_preprocessed_logmel_ieee.tiff",
+      "bytes": 4089134,
+      "sha256": "8399278a7d9038b7c6ebed7b868a484be93abbce341b54e88e0695d46bbe3a12"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\beehave_preprocessing_pipeline_ieee.pdf",
+      "bytes": 75066,
+      "sha256": "c0a9550a8a00738e7d53e1e87ea22e5054c2c71cb6b958d022294777f775e1fb"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\beehave_preprocessing_pipeline_ieee.png",
+      "bytes": 261999,
+      "sha256": "1028fe78e2ba378a58680f78cd701f7e52f763dd983104321cc36f7c8309cc81"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\beehave_preprocessing_pipeline_ieee.tiff",
+      "bytes": 566626,
+      "sha256": "a1b9a7c8ae290b6526ec6ac20241b8ce91957ddc9082944c2a8c5b28ddc41aa4"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\combined_bee_non_bee_raw_vs_final_ieee.pdf",
+      "bytes": 304271,
+      "sha256": "3ff2c9e66b653ff959db2af2e97702af0d5b12293c8df63e33b41415d5d266fc"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\combined_bee_non_bee_raw_vs_final_ieee.png",
+      "bytes": 1197738,
+      "sha256": "3ac210ede8a00f88c298dbae1c491508998d8a637a12e94aed03a0427f289718"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\combined_bee_non_bee_raw_vs_final_ieee.tiff",
+      "bytes": 7121828,
+      "sha256": "1209eb68b6a34dfaabdc7323a21f944ca87aa1dedcec2fec02de14f42951372d"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\non_bee_logmel_spectral_progression_ieee.pdf",
+      "bytes": 108009,
+      "sha256": "87ae5c6f16b220e133a92efe68e65e9c4f21b9c46072a492ed5d904a7aaa51cc"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\non_bee_logmel_spectral_progression_ieee.png",
+      "bytes": 410717,
+      "sha256": "652852d4128948dd95220b92a6b4f65cf901ef21cb6b065d2e77a2c86883801b"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\non_bee_logmel_spectral_progression_ieee.tiff",
+      "bytes": 3206340,
+      "sha256": "d02785a2f46b03f46d00d43e0722f72cff24bb260da9699322e9581ed4fbdd9d"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\non_bee_raw_vs_preprocessed_logmel_ieee.pdf",
+      "bytes": 189857,
+      "sha256": "4752bb68a23e245484948546bb4b094b7000fa5d1179c4500fa91d7d4e759407"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\non_bee_raw_vs_preprocessed_logmel_ieee.png",
+      "bytes": 605433,
+      "sha256": "be33caf31fa288fe41fba276955779074419715b95a95809d0a33ac7f6a40f74"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\figures\\non_bee_raw_vs_preprocessed_logmel_ieee.tiff",
+      "bytes": 4823220,
+      "sha256": "81346e570da127df546f520f88ea1ebd96d4fa6791ffa62360677644942aeb1a"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\generate_ieee_logmel_figures.py",
+      "bytes": 32450,
+      "sha256": "34b5e083a47662f13281ce289dfab3182b0a63c79a22dd748bea67a976e097ce"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\README.md",
+      "bytes": 1394,
+      "sha256": "20ce2099b14d1ed139e0cee8a6c4d1a4e8b63d24bedae24bbe5c2b0a7d0caa1d"
+    },
+    {
+      "path": "E:\\BeeHave\\methodology_logmel_visualizations_20261006\\sample_selection_and_processing_metadata.json",
+      "bytes": 10176,
+      "sha256": "e36e9ff8f247d1b2f3745252b8e22a67561c65193b8237b3a1a81eb317f1bebd"
+    }
+  ]
+}

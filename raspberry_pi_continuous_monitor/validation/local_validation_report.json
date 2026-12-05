@@ -1,0 +1,202 @@
+{
+  "status": "passed",
+  "created_utc": "2026-10-07T18:08:13.124685+00:00",
+  "scope": "desktop non-hardware validation",
+  "raspberry_pi_accessed": false,
+  "microphone_accessed": false,
+  "bme280_accessed": false,
+  "locked_test_dataset_accessed": false,
+  "checks": {
+    "syntax": {
+      "status": "passed",
+      "files": [
+        "acoustic_frequency.py",
+        "beehave_continuous_monitor.py",
+        "portable_audio_features.py",
+        "spearman_correlation.py",
+        "visitation_analytics.py"
+      ]
+    },
+    "artifact_hashes": {
+      "status": "passed",
+      "model_sha256": "592525669d9d876cbd9fe852da1bb5182a0f19bc0f61d01ea08cb1c30b5ebf22",
+      "preprocessing_sha256": "cb423458320206e4360bbe5539ffbd9d4dbb5129fc43d6958b33e4ec71416c78"
+    },
+    "frequency_estimator": {
+      "status": "passed",
+      "tones": [
+        {
+          "expected_hz": 150.0,
+          "estimated_hz": 150.0197448698331,
+          "absolute_error_hz": 0.019744869833090206,
+          "confidence": 0.99519182827442,
+          "status": "valid"
+        },
+        {
+          "expected_hz": 180.0,
+          "estimated_hz": 180.01639787438543,
+          "absolute_error_hz": 0.016397874385432942,
+          "confidence": 0.9968447236985,
+          "status": "valid"
+        },
+        {
+          "expected_hz": 223.0,
+          "estimated_hz": 223.0123547175468,
+          "absolute_error_hz": 0.012354717546799066,
+          "confidence": 0.9975598172662729,
+          "status": "valid"
+        },
+        {
+          "expected_hz": 300.0,
+          "estimated_hz": 300.0135317731226,
+          "absolute_error_hz": 0.013531773122622326,
+          "confidence": 0.9975961771842633,
+          "status": "valid"
+        }
+      ],
+      "silence_status": "no_periodic_frames"
+    },
+    "preprocessing_and_model": {
+      "status": "passed",
+      "feature_shape": [
+        128,
+        128,
+        1
+      ],
+      "feature_dtype": "float32",
+      "feature_minimum": -0.1124357208609581,
+      "feature_maximum": 0.9123116135597229,
+      "runtime": "tensorflow",
+      "synthetic_score": 0.042044252157211304
+    },
+    "spearman": {
+      "status": "passed",
+      "latest": {
+        "completed_bin_start_utc": "2033-05-18T03:44:00+00:00",
+        "completed_bin_end_utc": "2033-05-18T03:45:00+00:00",
+        "total_three_second_windows": 1,
+        "bee_positive_three_second_windows": 1,
+        "visitation_frequency": "1",
+        "environment_valid_windows": 1,
+        "eligible_three_second_windows": 1,
+        "bin_valid": true,
+        "bin_status": "valid",
+        "median_estimated_fundamental_frequency_hz": "172",
+        "median_temperature_c": "31",
+        "median_humidity_pct": "69",
+        "rolling_valid_bins": 12,
+        "rolling_window_hours": "0.2",
+        "temperature_spearman_rho": "1",
+        "temperature_p_value": "0",
+        "humidity_spearman_rho": "-1",
+        "humidity_p_value": "0",
+        "correlation_status": "ok",
+        "rolling_valid_visitation_bins": 12,
+        "visitation_temperature_spearman_rho": "0.8690481893",
+        "visitation_temperature_p_value": "0.0002424308244",
+        "visitation_humidity_spearman_rho": "-0.8690481893",
+        "visitation_humidity_p_value": "0.0002424308244",
+        "visitation_correlation_status": "ok"
+      }
+    },
+    "visitation_analytics": {
+      "status": "passed",
+      "completed_periods": 2,
+      "first_period_visitation_frequency": 0.8,
+      "second_period_visitation_frequency": 0.2,
+      "provisional_peak": {
+        "hive_id": "validation_hive",
+        "local_date": "2026-10-08",
+        "peak_period_start_local": "2026-10-08T02:06:00+08:00",
+        "peak_period_end_local": "2026-10-08T02:07:00+08:00",
+        "peak_visitation_frequency": "0.8",
+        "peak_visitation_frequency_percent": "80",
+        "peak_bee_positive_segments": "16",
+        "peak_total_segments": "20",
+        "completed_hourly_periods": "2",
+        "tied_peak_period_count": "1",
+        "tied_peak_periods_local": "2026-10-08T02:06:00+08:00/2026-10-08T02:07:00+08:00",
+        "status": "provisional",
+        "updated_utc": "2026-10-07T18:08:12.848817+00:00"
+      },
+      "restart_recovered_current_period_segments": 1
+    },
+    "storage_and_ram": {
+      "status": "passed",
+      "ram_snapshot": {
+        "cpu_temperature_c": "",
+        "cpu_percent": "14.500",
+        "cpu_frequency_mhz": "3600.000",
+        "process_rss_mib": "377.312",
+        "ram_total_mib": "12196.383",
+        "ram_used_mib": "9711.137",
+        "ram_available_mib": "2485.246",
+        "ram_usage_percent": "79.600",
+        "swap_total_mib": "12569.180",
+        "swap_used_mib": "2167.434",
+        "swap_usage_percent": "17.200",
+        "ram_status": "ok",
+        "ram_status_reason": ""
+      },
+      "storage_states": {
+        "ok": {
+          "timestamp_utc": "2033-05-18T03:33:20+00:00",
+          "monitored_path": "C:\\Users\\nicas\\AppData\\Local\\Temp\\beehave_storage_9lh72gi5",
+          "mount_point": "C:\\",
+          "device": "C:\\",
+          "storage_total_gib": "446.561069",
+          "storage_used_gib": "272.558445",
+          "storage_free_gib": "174.002625",
+          "storage_usage_percent": "61.034977",
+          "warning_usage_percent": "100.000",
+          "critical_usage_percent": "101.000",
+          "warning_free_gib": "0.000",
+          "critical_free_gib": "0.000",
+          "storage_status": "ok",
+          "status_reason": ""
+        },
+        "warning": {
+          "timestamp_utc": "2033-05-18T03:33:20+00:00",
+          "monitored_path": "C:\\Users\\nicas\\AppData\\Local\\Temp\\beehave_storage_9lh72gi5",
+          "mount_point": "C:\\",
+          "device": "C:\\",
+          "storage_total_gib": "446.561069",
+          "storage_used_gib": "272.558445",
+          "storage_free_gib": "174.002625",
+          "storage_usage_percent": "61.034977",
+          "warning_usage_percent": "0.000",
+          "critical_usage_percent": "101.000",
+          "warning_free_gib": "0.000",
+          "critical_free_gib": "0.000",
+          "storage_status": "warning",
+          "status_reason": "usage_at_or_above_warning_threshold"
+        },
+        "critical": {
+          "timestamp_utc": "2033-05-18T03:33:20+00:00",
+          "monitored_path": "C:\\Users\\nicas\\AppData\\Local\\Temp\\beehave_storage_9lh72gi5",
+          "mount_point": "C:\\",
+          "device": "C:\\",
+          "storage_total_gib": "446.561069",
+          "storage_used_gib": "272.558445",
+          "storage_free_gib": "174.002625",
+          "storage_usage_percent": "61.034977",
+          "warning_usage_percent": "0.000",
+          "critical_usage_percent": "0.000",
+          "warning_free_gib": "0.000",
+          "critical_free_gib": "0.000",
+          "storage_status": "critical",
+          "status_reason": "usage_at_or_above_critical_threshold"
+        }
+      }
+    }
+  },
+  "remaining_required_validation": [
+    "Raspberry Pi dependency and self-test",
+    "ICS43434 live capture and channel verification",
+    "BME280 live readings",
+    "short continuous run with accelerated storage interval",
+    "one-hour WAV rotation and disk-threshold behavior on the deployment filesystem",
+    "systemd stop/restart and graceful file finalization",
+    "field calibration of estimated fundamental-frequency quality thresholds"
+  ]
+}
