@@ -1,0 +1,71 @@
+[
+  {
+    "first_model": "TensorFlow/Keras Log-Mel CNN",
+    "second_model": "PyTorch Log-Mel CNN",
+    "first_wrong_second_correct": 2,
+    "first_correct_second_wrong": 4,
+    "discordant_pairs": 6,
+    "exact_two_sided_mcnemar_p_value": 0.6875,
+    "reject_equal_error_rates_at_0_05": false,
+    "cluster_bootstrap": {
+      "method": "paired cluster bootstrap resampling source_group_id",
+      "iterations": 10000,
+      "clusters": 446,
+      "observed_accuracy_difference_first_minus_second": 0.0008988764044943753,
+      "bootstrap_mean": 0.0006563113936777582,
+      "bootstrap_median": 0.0008944543828264759,
+      "percentile_95_ci": [
+        0.0,
+        0.0013210112356608816
+      ],
+      "proportion_difference_gt_zero": 0.6351,
+      "proportion_equal_zero": 0.3649
+    }
+  },
+  {
+    "first_model": "TensorFlow/Keras Log-Mel CNN",
+    "second_model": "Librosa MFCC + scikit-learn/LIBSVM SVM",
+    "first_wrong_second_correct": 1,
+    "first_correct_second_wrong": 42,
+    "discordant_pairs": 43,
+    "exact_two_sided_mcnemar_p_value": 1.000444171950221e-11,
+    "reject_equal_error_rates_at_0_05": true,
+    "cluster_bootstrap": {
+      "method": "paired cluster bootstrap resampling source_group_id",
+      "iterations": 10000,
+      "clusters": 446,
+      "observed_accuracy_difference_first_minus_second": 0.018426966292134805,
+      "bootstrap_mean": 0.01358685115552926,
+      "bootstrap_median": 0.018336314847942754,
+      "percentile_95_ci": [
+        0.0,
+        0.027074620294959276
+      ],
+      "proportion_difference_gt_zero": 0.6411,
+      "proportion_equal_zero": 0.3589
+    }
+  },
+  {
+    "first_model": "PyTorch Log-Mel CNN",
+    "second_model": "Librosa MFCC + scikit-learn/LIBSVM SVM",
+    "first_wrong_second_correct": 2,
+    "first_correct_second_wrong": 41,
+    "discordant_pairs": 43,
+    "exact_two_sided_mcnemar_p_value": 2.1532287064474076e-10,
+    "reject_equal_error_rates_at_0_05": true,
+    "cluster_bootstrap": {
+      "method": "paired cluster bootstrap resampling source_group_id",
+      "iterations": 10000,
+      "clusters": 446,
+      "observed_accuracy_difference_first_minus_second": 0.01752808988764043,
+      "bootstrap_mean": 0.012757545268347197,
+      "bootstrap_median": 0.017418490397498883,
+      "percentile_95_ci": [
+        0.0,
+        0.025753907109839314
+      ],
+      "proportion_difference_gt_zero": 0.6325,
+      "proportion_equal_zero": 0.3675
+    }
+  }
+]

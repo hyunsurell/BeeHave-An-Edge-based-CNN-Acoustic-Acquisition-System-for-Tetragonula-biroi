@@ -1,0 +1,35 @@
+{
+  "approved_conditions": [
+    {
+      "name": "rmsprop_fixed",
+      "optimizer_name": "rmsprop",
+      "learning_rate": 0.001185782568514939,
+      "scheduler": false
+    },
+    {
+      "name": "rmsprop_scheduler",
+      "optimizer_name": "rmsprop",
+      "learning_rate": 0.001185782568514939,
+      "scheduler": true
+    },
+    {
+      "name": "adam_fixed",
+      "optimizer_name": "adam",
+      "learning_rate": 0.0008397166171207759,
+      "scheduler": false
+    },
+    {
+      "name": "adam_scheduler",
+      "optimizer_name": "adam",
+      "learning_rate": 0.0008397166171207759,
+      "scheduler": true
+    }
+  ],
+  "epochs_per_condition": 20,
+  "early_stopping_used": false,
+  "checkpoint_monitor": "validation loss",
+  "seed": 20261006,
+  "training_rows": 11094,
+  "validation_rows": 2255,
+  "test_manifest_read": false
+}

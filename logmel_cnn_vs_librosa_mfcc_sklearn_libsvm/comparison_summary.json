@@ -1,0 +1,151 @@
+{
+  "status": "complete",
+  "rows": 2225,
+  "metrics": {
+    "TensorFlow/Keras Log-Mel CNN": {
+      "threshold": 0.5075232992,
+      "accuracy": 0.9964044943820225,
+      "balanced_accuracy": 0.9966187658495351,
+      "precision": 1.0,
+      "recall_sensitivity": 0.9932375316990701,
+      "specificity": 1.0,
+      "f1": 0.996607294317218,
+      "matthews_correlation_coefficient": 0.9928091496597066,
+      "roc_auc": 0.9999967550535984,
+      "pr_auc_average_precision": 0.9999971406028134,
+      "binary_log_loss": 0.010267794649045332,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.006762468300929858,
+      "negative_predictive_value": 0.9923809523809524,
+      "tn": 1042,
+      "fp": 0,
+      "fn": 8,
+      "tp": 1175,
+      "samples": 2225
+    },
+    "PyTorch Log-Mel CNN": {
+      "threshold": 0.59867800775,
+      "accuracy": 0.9955056179775281,
+      "balanced_accuracy": 0.9957734573119188,
+      "precision": 1.0,
+      "recall_sensitivity": 0.9915469146238377,
+      "specificity": 1.0,
+      "f1": 0.9957555178268251,
+      "matthews_correlation_coefficient": 0.9910204658453686,
+      "roc_auc": 0.9999943213437972,
+      "pr_auc_average_precision": 0.9999950084084442,
+      "binary_log_loss": 0.012413000407992092,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.008453085376162295,
+      "negative_predictive_value": 0.9904942965779467,
+      "tn": 1042,
+      "fp": 0,
+      "fn": 10,
+      "tp": 1173,
+      "samples": 2225
+    },
+    "Librosa MFCC + scikit-learn/LIBSVM SVM": {
+      "threshold": 0.9814296561615,
+      "accuracy": 0.9779775280898877,
+      "balanced_accuracy": 0.9792899408284024,
+      "precision": 1.0,
+      "recall_sensitivity": 0.9585798816568047,
+      "specificity": 1.0,
+      "f1": 0.9788519637462235,
+      "matthews_correlation_coefficient": 0.9568318851072157,
+      "roc_auc": 0.9997071435872558,
+      "pr_auc_average_precision": 0.9997517431380698,
+      "binary_log_loss": 0.021127620582818366,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.041420118343195256,
+      "negative_predictive_value": 0.9550870760769936,
+      "tn": 1042,
+      "fp": 0,
+      "fn": 49,
+      "tp": 1134,
+      "samples": 2225
+    }
+  },
+  "pairwise_statistics": [
+    {
+      "first_model": "TensorFlow/Keras Log-Mel CNN",
+      "second_model": "PyTorch Log-Mel CNN",
+      "first_wrong_second_correct": 2,
+      "first_correct_second_wrong": 4,
+      "discordant_pairs": 6,
+      "exact_two_sided_mcnemar_p_value": 0.6875,
+      "reject_equal_error_rates_at_0_05": false,
+      "cluster_bootstrap": {
+        "method": "paired cluster bootstrap resampling source_group_id",
+        "iterations": 10000,
+        "clusters": 446,
+        "observed_accuracy_difference_first_minus_second": 0.0008988764044943753,
+        "bootstrap_mean": 0.0006563113936777582,
+        "bootstrap_median": 0.0008944543828264759,
+        "percentile_95_ci": [
+          0.0,
+          0.0013210112356608816
+        ],
+        "proportion_difference_gt_zero": 0.6351,
+        "proportion_equal_zero": 0.3649
+      }
+    },
+    {
+      "first_model": "TensorFlow/Keras Log-Mel CNN",
+      "second_model": "Librosa MFCC + scikit-learn/LIBSVM SVM",
+      "first_wrong_second_correct": 1,
+      "first_correct_second_wrong": 42,
+      "discordant_pairs": 43,
+      "exact_two_sided_mcnemar_p_value": 1.000444171950221e-11,
+      "reject_equal_error_rates_at_0_05": true,
+      "cluster_bootstrap": {
+        "method": "paired cluster bootstrap resampling source_group_id",
+        "iterations": 10000,
+        "clusters": 446,
+        "observed_accuracy_difference_first_minus_second": 0.018426966292134805,
+        "bootstrap_mean": 0.01358685115552926,
+        "bootstrap_median": 0.018336314847942754,
+        "percentile_95_ci": [
+          0.0,
+          0.027074620294959276
+        ],
+        "proportion_difference_gt_zero": 0.6411,
+        "proportion_equal_zero": 0.3589
+      }
+    },
+    {
+      "first_model": "PyTorch Log-Mel CNN",
+      "second_model": "Librosa MFCC + scikit-learn/LIBSVM SVM",
+      "first_wrong_second_correct": 2,
+      "first_correct_second_wrong": 41,
+      "discordant_pairs": 43,
+      "exact_two_sided_mcnemar_p_value": 2.1532287064474076e-10,
+      "reject_equal_error_rates_at_0_05": true,
+      "cluster_bootstrap": {
+        "method": "paired cluster bootstrap resampling source_group_id",
+        "iterations": 10000,
+        "clusters": 446,
+        "observed_accuracy_difference_first_minus_second": 0.01752808988764043,
+        "bootstrap_mean": 0.012757545268347197,
+        "bootstrap_median": 0.017418490397498883,
+        "percentile_95_ci": [
+          0.0,
+          0.025753907109839314
+        ],
+        "proportion_difference_gt_zero": 0.6325,
+        "proportion_equal_zero": 0.3675
+      }
+    }
+  ],
+  "input_prediction_sha256": {
+    "TensorFlow/Keras Log-Mel CNN": "8bf73311dc34176dcad0c05f0cc6a7eb7e0600441235fb8495f3674db7b683be",
+    "PyTorch Log-Mel CNN": "31fbb56df489dabb8cf0e2eaeb42505d199f951c0a64f2e898240e3979745b05",
+    "Librosa MFCC + scikit-learn/LIBSVM SVM": "058392490bebaa6c25a91e3e9dc9f6a54259227de4194df7f2f7cf33b4cf8ec1"
+  },
+  "interpretation_limits": [
+    "These results measure performance on the shared internal locked test split, not new-field generalization.",
+    "Adjacent clips from the same recording are correlated; cluster-bootstrap intervals are therefore emphasized.",
+    "The TensorFlow and PyTorch entries use Log-Mel CNNs; the MFCC pipeline uses Librosa features and scikit-learn SVC backed by LIBSVM.",
+    "No hyperparameter or threshold was changed after the MFCC + scikit-learn/LIBSVM SVM test results were opened."
+  ]
+}

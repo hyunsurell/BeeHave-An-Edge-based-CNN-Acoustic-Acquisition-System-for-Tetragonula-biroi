@@ -1,0 +1,38 @@
+{
+  "created_unix_time": 1791040507.2766247,
+  "objective": "maximize validation PR-AUC",
+  "selection_tie_breakers": [
+    "validation ROC-AUC",
+    "balanced accuracy at threshold 0.5",
+    "F1 at threshold 0.5",
+    "lower validation log loss",
+    "lower parameter count"
+  ],
+  "target_total_trials": 20,
+  "maximum_epochs_per_trial": 10,
+  "filter": "bandpass_80_7600",
+  "feature_configuration": {
+    "sample_rate": 16000,
+    "duration_seconds": 3.0,
+    "n_fft": 1024,
+    "hop_length": 512,
+    "n_mels": 128,
+    "fmin": 20.0,
+    "fmax": 7600.0,
+    "image_height": 128,
+    "image_width": 128,
+    "top_db": 80.0,
+    "standardization_clip": 4.0,
+    "filter_order": 4,
+    "training_gain_db_min": -12.0,
+    "training_gain_db_max": 12.0,
+    "seed": 20261003
+  },
+  "train_rows": 11094,
+  "validation_rows": 2255,
+  "train_manifest_sha256": "87590249eba9e8a906e6416c38b74207e2dc8a97fb0e4cef75b1acff910d55f5",
+  "validation_manifest_sha256": "900f1a7114192b67daf0206c9640c28d7d5da36013a02cb1c62709d2a63c3841",
+  "test_manifest_read": false,
+  "seed": 20261003,
+  "maximum_model_parameters": 1000000
+}

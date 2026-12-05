@@ -1,0 +1,14 @@
+{
+  "comparison": "paired three-model comparison on the identical locked test rows",
+  "models": [
+    "TensorFlow/Keras Log-Mel CNN",
+    "PyTorch Log-Mel CNN",
+    "Librosa MFCC + scikit-learn/LIBSVM SVM"
+  ],
+  "primary_statistical_comparison": "pairwise exact McNemar tests",
+  "dependence_aware_interval": "paired source-group cluster bootstrap accuracy difference",
+  "bootstrap_iterations": 10000,
+  "retuning_from_test": false,
+  "new_inference_performed": false,
+  "note": "SVM is framework-independent; it is compared against both TensorFlow/Keras and PyTorch CNNs."
+}

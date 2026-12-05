@@ -1,0 +1,9 @@
+{
+  "total_trials": 20,
+  "completed_trials": 15,
+  "pruned_trials": 5,
+  "failed_trials": 0,
+  "selected_trial_number": 16,
+  "selected_validation_pr_auc": 1.0,
+  "test_set_used": false
+}
